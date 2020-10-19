@@ -1,4 +1,4 @@
-Getting Started
+## **시작하기** ##
 ```bash
 git clone https://github.com/HuneOpenUp/ossFileTransferClient.git
 
@@ -13,7 +13,7 @@ make -j 4
 ./bin/ftc
 ```
 
-Release Build
+## **릴리즈 빌드** ##
 ```bash
 rm -rf ./build;
 mkdir ./build;
