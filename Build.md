@@ -1,6 +1,17 @@
 # **시작하기** #
+ossFileTransferClient는 개방형OS 3사(구름OS, 하모니카OS, TMAXOS)를 지원합니다.
+기본적인 개발환경은 Ubuntu18.04를 사용하며 의존성을 가지는 패키지는 다음과 같이 설치하여 주십시오.
+
+```bash
+sudo apt install libgtk-3-dev
+sudo apt install libwebkit2gtk-4.0-dev
+sudo apt install uuid
+sudo apt install libssl1.0-dev
+sudo apt install libjson-glib-dev
+```
 
 
+## **빌드** ##
 ```bash
 git clone https://github.com/HuneOpenUp/ossFileTransferClient.git
 
