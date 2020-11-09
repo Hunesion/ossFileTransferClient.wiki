@@ -7,6 +7,7 @@ ossFileTransferClient는 개방형OS 3사(구름OS, 하모니카OS, TMAXOS)를 �
 sudo apt install libgtk-3-dev
 sudo apt install libwebkit2gtk-4.0-dev
 sudo apt install uuid
+sudo apt install uuid-dev
 sudo apt install libssl1.0-dev
 sudo apt install libjson-glib-dev
 ```
