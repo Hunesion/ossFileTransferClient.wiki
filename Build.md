@@ -14,7 +14,7 @@ sudo apt install libssl1.0-dev
 sudo apt install libjson-glib-dev
 ```
 
-TMAX OS HE버전에서 개발 및 실행할 경우 아래의 의존성 패키지를 추가 설치하여 주십시오.
+TMAX OS HE버전에서 실행할 경우 아래의 의존성 패키지를 추가 설치하여 주십시오.
 추가 의존성 패키지는 [여기](https://github.com/HuneOpenUp/ossFileTransferClient/tree/master/dependency/tmax)에서 다운로드 할 수 있습니다.
 
 ```bash
